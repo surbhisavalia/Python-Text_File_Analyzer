@@ -1,0 +1,3 @@
+Python is easy. Python is powerful.
+Contact: info@example.com
+My email is student@gmail.com.

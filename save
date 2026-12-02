@@ -1,0 +1,32 @@
+===== TEXT FILE ANALYZER REPORT =====
+
+Date and Time: 02-12-2026 23:51:08
+Input File: sample.txt
+
+FILE STATISTICS
+Lines: 3
+Words: 10
+Characters: 92
+
+UNIQUE WORDS
+contact, easy, email, is, my, powerful, python
+
+WORD FREQUENCY
+contact : 1
+easy : 1
+email : 1
+is : 3
+my : 1
+powerful : 1
+python : 2
+
+TOP 5 FREQUENT WORDS
+is : 3
+python : 2
+contact : 1
+easy : 1
+email : 1
+
+EMAIL IDs
+info@example.com
+student@gmail.com
